@@ -162,7 +162,7 @@
     --color-bg-6: rgba(194, 65, 12, 0.15); /* Dark orange */
     --color-bg-7: rgba(190, 24, 93, 0.15); /* Dark pink */
     --color-bg-8: rgba(8, 145, 178, 0.15); /* Dark cyan */
-    
+
     /* Semantic Color Tokens (Dark Mode) */
     --color-background: var(--color-charcoal-700);
     --color-surface: var(--color-charcoal-800);
@@ -222,7 +222,7 @@
   --color-bg-6: rgba(194, 65, 12, 0.15); /* Dark orange */
   --color-bg-7: rgba(190, 24, 93, 0.15); /* Dark pink */
   --color-bg-8: rgba(8, 145, 178, 0.15); /* Dark cyan */
-  
+
   /* Semantic Color Tokens (Dark Mode) */
   --color-background: var(--color-charcoal-700);
   --color-surface: var(--color-charcoal-800);
@@ -268,7 +268,7 @@
   --color-brown-600-rgb: 94, 82, 64;
   --color-teal-500-rgb: 33, 128, 141;
   --color-slate-900-rgb: 19, 52, 59;
-  
+
   /* Semantic Color Tokens (Light Mode) */
   --color-background: var(--color-cream-50);
   --color-surface: var(--color-cream-100);
@@ -732,34 +732,41 @@ select.form-control {
 }
 
 @font-face {
-  font-family: 'FKGroteskNeue';
-  src: url('https://r2cdn.perplexity.ai/fonts/FKGroteskNeue.woff2')
-    format('woff2');
+  font-family: "FKGroteskNeue";
+  src: url("https://r2cdn.perplexity.ai/fonts/FKGroteskNeue.woff2")
+    format("woff2");
 }
 
 /* END PERPLEXITY DESIGN SYSTEM */
 /* Hero Section */
 .hero {
-  background: linear-gradient(135deg, var(--color-bg-1) 0%, var(--color-bg-8) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--color-bg-1) 0%,
+    var(--color-bg-8) 100%
+  );
   min-height: 100vh;
   display: flex;
   align-items: center;
   position: relative;
   overflow: hidden;
+  --bg-image: url("https://images.unsplash.com/photo-1519681393784-d12026793275");
 }
 
 .hero::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   left: 0;
   right: 0;
   bottom: 0;
-  background-image: url('https://pplx-res.cloudinary.com/image/upload/v1756536245/pplx_project_search_images/50d468c96568d18621e606c19132006559ee8666.png');
+  /* Use the custom property here */
+  background-image: var(--bg-image);
   background-size: cover;
   background-position: center;
-  opacity: 0.1;
+  opacity: 0.4;
   z-index: 1;
+  transition: background-image 1s ease-in-out;
 }
 
 .hero-content {
@@ -1023,13 +1030,15 @@ select.form-control {
 }
 
 .section-title {
+  color: var(--color-text);
   font-size: var(--font-size-3xl);
   font-weight: var(--font-weight-bold);
   margin-bottom: var(--space-16);
 }
 
 .section-subtitle {
-  color: var(--color-text-secondary);
+  color: var(--color-text);
+  /* color: white !important; */
   font-size: var(--font-size-lg);
   max-width: 600px;
   margin: 0 auto;
@@ -1140,29 +1149,29 @@ select.form-control {
   .nav-links {
     display: none;
   }
-  
+
   .mobile-menu-btn {
     display: block;
   }
-  
+
   .hero {
     min-height: 90vh;
     text-align: center;
   }
-  
+
   .section-title {
     font-size: var(--font-size-2xl);
   }
-  
+
   .form-row {
     grid-template-columns: 1fr;
   }
-  
+
   .cta-buttons {
     flex-direction: column;
     align-items: center;
   }
-  
+
   .btn-cta {
     width: 100%;
     max-width: 300px;

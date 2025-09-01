@@ -123,8 +123,8 @@ const HeroSection = () => {
   function changeBackground() {
     console.log("Changing background", currentIndex);
     const images = [
-      "/images/slider1.jpg",
-      "/images/slider2.jpg",
+      // "/images/slider1.jpg",
+      // "/images/slider2.jpg",
       "/images/slider3.jpg",
       "/images/slider4.jpg",
     ];

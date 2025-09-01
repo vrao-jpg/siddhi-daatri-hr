@@ -141,7 +141,7 @@ const HeroSection = () => {
   useEffect(() => {
     setTimeout(() => {
       changeBackground();
-    }, 2000);
+    }, 1000);
   }, [currentIndex]);
 
   return (
